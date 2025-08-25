@@ -1,0 +1,98 @@
+package y0;
+
+import java.net.InetAddress;
+import java.net.URI;
+import java.net.URL;
+import java.util.BitSet;
+import java.util.Currency;
+import java.util.Locale;
+import java.util.UUID;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicIntegerArray;
+import v0.h;
+import v0.r;
+
+public abstract class i0 {
+    public static final Y A;
+    public static final i B;
+    public static final Y a;
+    public static final Y b;
+    public static final c0 c;
+    public static final a0 d;
+    public static final a0 e;
+    public static final a0 f;
+    public static final a0 g;
+    public static final Y h;
+    public static final Y i;
+    public static final Y j;
+    public static final F k;
+    public static final a0 l;
+    public static final K m;
+    public static final L n;
+    public static final M o;
+    public static final Y p;
+    public static final Y q;
+    public static final Y r;
+    public static final Y s;
+    public static final Y t;
+    public static final Y u;
+    public static final Y v;
+    public static final Y w;
+    public static final s x;
+    public static final Y y;
+    public static final m z;
+
+    static {
+        r r0 = new O().a();
+        i0.a = new Y(Class.class, r0, 0);
+        r r1 = new Z().a();
+        i0.b = new Y(BitSet.class, r1, 0);
+        b0 b00 = new b0();
+        i0.c = new c0();
+        i0.d = new a0(Boolean.TYPE, Boolean.class, b00);
+        d0 d00 = new d0();
+        i0.e = new a0(Byte.TYPE, Byte.class, d00);
+        e0 e00 = new e0();
+        i0.f = new a0(Short.TYPE, Short.class, e00);
+        f0 f00 = new f0();
+        i0.g = new a0(Integer.TYPE, Integer.class, f00);
+        r r2 = new g0().a();
+        i0.h = new Y(AtomicInteger.class, r2, 0);
+        r r3 = new h0().a();
+        i0.i = new Y(AtomicBoolean.class, r3, 0);
+        r r4 = new E().a();
+        i0.j = new Y(AtomicIntegerArray.class, r4, 0);
+        i0.k = new F();
+        new G();
+        new H();
+        I i0 = new I();
+        i0.l = new a0(Character.TYPE, Character.class, i0);
+        J j0 = new J();
+        i0.m = new K();
+        i0.n = new L();
+        i0.o = new M();
+        i0.p = new Y(String.class, j0, 0);
+        N n0 = new N();
+        i0.q = new Y(StringBuilder.class, n0, 0);
+        P p0 = new P();
+        i0.r = new Y(StringBuffer.class, p0, 0);
+        Q q0 = new Q();
+        i0.s = new Y(URL.class, q0, 0);
+        S s0 = new S();
+        i0.t = new Y(URI.class, s0, 0);
+        T t0 = new T();
+        i0.u = new Y(InetAddress.class, t0, 1);
+        U u0 = new U();
+        i0.v = new Y(UUID.class, u0, 0);
+        r r5 = new V().a();
+        i0.w = new Y(Currency.class, r5, 0);
+        i0.x = new s(new W(), 2);
+        X x0 = new X();
+        i0.y = new Y(Locale.class, x0, 0);
+        i0.z = m.a;
+        i0.A = new Y(h.class, m.a, 1);
+        i0.B = j.d;
+    }
+}
+

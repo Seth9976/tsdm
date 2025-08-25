@@ -1,0 +1,94 @@
+package I2;
+
+import N2.e;
+import java.util.LinkedHashSet;
+import java.util.Set;
+import l2.f;
+import n1.B;
+import n1.i;
+
+public abstract class t {
+    public static final f a;
+    public static final f b;
+    public static final f c;
+    public static final f d;
+    public static final f e;
+    public static final f f;
+    public static final f g;
+    public static final f h;
+    public static final f i;
+    public static final f j;
+    public static final f k;
+    public static final f l;
+    public static final e m;
+    public static final f n;
+    public static final f o;
+    public static final f p;
+    public static final f q;
+    public static final Set r;
+    public static final Set s;
+    public static final Set t;
+
+    static {
+        f f0 = f.e("getValue");
+        t.a = f0;
+        f f1 = f.e("setValue");
+        t.b = f1;
+        f f2 = f.e("provideDelegate");
+        t.c = f2;
+        f f3 = f.e("equals");
+        t.d = f3;
+        f.e("hashCode");
+        f f4 = f.e("compareTo");
+        t.e = f4;
+        f f5 = f.e("contains");
+        t.f = f5;
+        t.g = f.e("invoke");
+        t.h = f.e("iterator");
+        t.i = f.e("get");
+        t.j = f.e("set");
+        t.k = f.e("next");
+        t.l = f.e("hasNext");
+        f.e("toString");
+        t.m = new e("component\\d+");
+        f f6 = f.e("and");
+        f f7 = f.e("or");
+        f f8 = f.e("xor");
+        f f9 = f.e("inv");
+        f f10 = f.e("shl");
+        f f11 = f.e("shr");
+        f f12 = f.e("ushr");
+        f f13 = f.e("inc");
+        t.n = f13;
+        f f14 = f.e("dec");
+        t.o = f14;
+        f f15 = f.e("plus");
+        f f16 = f.e("minus");
+        f f17 = f.e("not");
+        f f18 = f.e("unaryMinus");
+        f f19 = f.e("unaryPlus");
+        f f20 = f.e("times");
+        f f21 = f.e("div");
+        f f22 = f.e("mod");
+        f f23 = f.e("rem");
+        f f24 = f.e("rangeTo");
+        t.p = f24;
+        f f25 = f.e("rangeUntil");
+        t.q = f25;
+        f f26 = f.e("timesAssign");
+        f f27 = f.e("divAssign");
+        f f28 = f.e("modAssign");
+        f f29 = f.e("remAssign");
+        f f30 = f.e("plusAssign");
+        f f31 = f.e("minusAssign");
+        i.O(new f[]{f13, f14, f19, f18, f17, f9});
+        t.r = i.O(new f[]{f19, f18, f17, f9});
+        Set set0 = i.O(new f[]{f20, f15, f16, f21, f22, f23, f24, f25});
+        t.s = set0;
+        LinkedHashSet linkedHashSet0 = B.l(i.O(new f[]{f6, f7, f8, f9, f10, f11, f12}), set0);
+        B.l(i.O(new f[]{f3, f5, f4}), linkedHashSet0);
+        t.t = i.O(new f[]{f26, f27, f28, f29, f30, f31});
+        i.O(new f[]{f0, f1, f2});
+    }
+}
+

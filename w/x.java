@@ -1,0 +1,10 @@
+package w;
+
+import android.app.Notification.Action.Builder;
+
+public abstract class x {
+    public static void a(Notification.Action.Builder notification$Action$Builder0) {
+        notification$Action$Builder0.setAuthenticationRequired(false);
+    }
+}
+
